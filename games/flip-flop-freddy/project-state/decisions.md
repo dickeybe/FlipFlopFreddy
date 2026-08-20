@@ -16,3 +16,4 @@
 | D-012 | 2026-08-20 | Approve Smallest Playable Puzzle Specification v1.0 for architecture planning | Approved | Studio Director instruction to proceed |
 | D-013 | 2026-08-20 | Activate OpenRouter under PR-0001 using ignored local secret storage; use Cohere North Mini Code as current verified free route and Kimi K3 as paid escalation | Approved/verified | Director authorization and smoke-test evidence |
 | D-014 | 2026-08-20 | Approve First Playable Architecture v0.1 and Unity 6000.0.42f1 for implementation | Approved | Studio Director explicit approval |
+| D-015 | 2026-08-20 | Supersede the initial editor pin with Unity 6000.5.9f1 before project creation; require Windows and WebGL modules | Approved/verified | Studio Director direction and local inventory |

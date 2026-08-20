@@ -19,5 +19,8 @@ obj/
 TestResults/
 *.user
 *.suo
+*.csproj
+*.sln
+*.slnx
 games/flip-flop-freddy/builds/*
 !games/flip-flop-freddy/builds/README.md

@@ -1,6 +1,6 @@
 # Work Package WP-0101 — Unity Shell
 
-- **Status:** Blocked — awaiting interactive Unity Hub license/project initialization
+- **Status:** Accepted with documented headless-license limitation
 - **Owner/role:** Unity Engineer / Technical Architect
 - **Milestone:** 1 — Technical Walking Skeleton
 - **Objective:** Create a reproducible Unity 6000.0.42f1 project shell with architectural folder boundaries and evidence that the editor can open it in batch mode.
@@ -30,3 +30,21 @@
 - **Files/state changed by Unity:** None.
 - **Direct monetary cost:** USD $0.
 - **Paid model usage:** None.
+
+### Resolution update
+
+- Studio Director installed Unity 6000.5.9f1 with Windows and WebGL modules and created the Universal 3D SRP project at the approved path.
+- Project version pin `6000.5.9f1 (b57deb96f08d)` verified.
+- ADR-0001 updated before game implementation.
+
+### Final verification
+
+- Unity project exists at the approved path and pins `6000.5.9f1 (b57deb96f08d)`.
+- Windows Standalone and WebGL editor modules registered in the Unity verification log.
+- Domain, Application, Unity Presentation, Edit Mode test, and Play Mode test assembly definitions created.
+- Domain and Application assemblies set `noEngineReferences: true`.
+- Unity reported `Mono: successfully reloaded assembly`; no C# compiler error was found in the verification log.
+- Git ignores Library, Logs, UserSettings, IDE project files, and build artifacts.
+- Headless Unity cannot complete normal shutdown/build validation because the isolated Codex identity loses the Studio Director's Unity licensing IPC channel. Interactive Unity remains the approved editor/build validation route until CI licensing is separately designed.
+- Direct monetary cost: USD $0.
+- OpenRouter cost: USD $0.

@@ -1,0 +1,16 @@
+{
+  "name": "FlipFlopFreddy.Domain.Tests",
+  "rootNamespace": "FlipFlopFreddy.Domain.Tests",
+  "references": ["FlipFlopFreddy.Domain", "FlipFlopFreddy.Application"],
+  "includePlatforms": ["Editor"],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": ["UNITY_INCLUDE_TESTS"],
+  "versionDefines": [],
+  "noEngineReferences": true,
+  "optionalUnityReferences": ["TestAssemblies"]
+}
+

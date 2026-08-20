@@ -1,10 +1,10 @@
 project: Flip-Flop Freddy
 phase: Milestone 0 - Studio Bootstrap
-status: awaiting_director_action
+status: in_progress
 baseline_specification: games/flip-flop-freddy/docs/design/smallest-playable-puzzle-specification-v1.0.md
 automatic_spending_authority_usd: 0
 paid_api_use_authorized: false
 external_publication_authorized: false
-current_work_package: WP-0101-unity-shell
+current_work_package: WP-0102-domain-foundation
 next_gate: milestone-0-director-review
 updated: 2026-08-20

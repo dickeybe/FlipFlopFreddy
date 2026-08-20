@@ -9,13 +9,13 @@ The workstation has Unity 6000.0.42f1 with Windows Standalone and WebGL modules,
 
 ## Decision
 
-Use Unity **6000.0.42f1** for the initial project. Target Windows development builds and WebGL development builds from the walking skeleton onward.
+Use Unity **6000.5.9f1** for the initial project. Target Windows development builds and WebGL development builds from the walking skeleton onward.
 
-**Approval:** Studio Director approved First Playable Architecture v0.1 and Unity 6000.0.42f1 for implementation on 2026-08-20.
+**Approval history:** The Studio Director initially approved 6000.0.42f1, then explicitly selected the latest installed final Unity 6.5 patch before project creation. Unity 6000.5.9f1 was verified with Windows and WebGL modules before the project was created on 2026-08-20.
 
 ## Consequences
 
-- Both targets use already-installed modules.
+- Both targets use verified installed modules.
 - The project pins its Unity editor version in `ProjectVersion.txt`.
 - Upgrades require a separate ADR, clean baseline build, test comparison, and Director approval when risk or cost is material.
 - Browser constraints are tested early rather than deferred.
