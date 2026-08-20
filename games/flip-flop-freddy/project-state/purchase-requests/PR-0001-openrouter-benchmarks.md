@@ -16,8 +16,11 @@
 - **Zero-cost alternative:** Local Ollama models and included ChatGPT/Codex capacity
 - **Expected benefit:** Determine whether inexpensive hosted models reduce effective implementation/review cost
 - **Credential policy:** Key must remain in user-level secret storage and must never enter Git, chat, logs, builds, or client-side code
-- **Preconditions before first call:** Record approximate existing balance; configure key securely; verify cost capture; confirm current price; run one capped smoke request
+- **OpenRouter account balance reported by Director:** USD $16.15 on 2026-08-20
+- **Project-authorized portion:** Maximum USD $10.00; the remaining balance is outside project authority
+- **Preconditions before first call:** Configure key securely; verify cost capture; confirm current price; run one capped smoke request
 - **Actual spend to date:** USD $0.00
+- **Authorized budget remaining:** USD $10.00
 - **Routing rule:** Use a capable free OpenRouter model first. Escalate to the Director-named paid model only when the free result fails the task acceptance criteria or benchmark threshold.
 
 ## Approved OpenRouter route
