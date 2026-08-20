@@ -1,2 +1,7 @@
 date,run_id,work_package,task_class,provider,model,metered,authorization,duration_seconds,input_units,output_units,currency,cost,retries,result,review_minutes,notes
+2026-08-20,MB-001,model-routing-baseline,small-csharp-draft,Ollama,qwen2.5-coder:latest,false,local-no-cost,14.11,91,500,USD,0,0,partial,3,"Plausible code; ignored requested test-name-only format and truncated"
+2026-08-20,MB-002A,model-routing-baseline,design-critique,Ollama,gpt-oss:20b,false,local-no-cost,23.36,154,350,USD,0,0,failed,2,"Output budget consumed by thinking; empty final response"
+2026-08-20,MB-002B,model-routing-baseline,design-critique,Ollama,gpt-oss:20b,false,local-no-cost,2.90,,250,USD,0,0,failed,1,"Empty final response"
+2026-08-20,MB-002C,model-routing-baseline,design-critique,Ollama,gpt-oss:20b,false,local-no-cost,8.09,,800,USD,0,0,failed,1,"Length stop after thinking; empty final response"
+2026-08-20,MB-002D,model-routing-baseline,format-control,Ollama,gpt-oss:20b,false,local-no-cost,1.13,72,35,USD,0,0,passed,1,"Exact OK control succeeded"
 
