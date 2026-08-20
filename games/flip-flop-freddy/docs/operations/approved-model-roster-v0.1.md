@@ -14,17 +14,16 @@ Installation and smoke testing incurred USD $0 direct monetary cost. Neither mod
 
 ## Hosted escalation candidates
 
-PR-0001 authorizes up to USD $10.00 total OpenRouter consumption under its limits. No call is permitted until the Studio Director names the permitted model(s), secure key configuration is complete, and the existing-balance record is complete.
+PR-0001 authorizes up to USD $10.00 total OpenRouter consumption under its limits. No call is permitted until secure key configuration and the existing-balance record are complete.
 
-| Previously proposed model | Intended use |
+| Approved model | Intended use |
 |---|---|
-| qwen/qwen3-coder-30b-a3b-instruct | Routine hosted code escalation |
-| qwen/qwen3-coder-next | Harder agentic/multi-file coding |
-| deepseek/deepseek-v3.2 | Architecture and adversarial QA/reasoning |
+| moonshotai/kimi-k2.6:free | First OpenRouter attempt when available and benchmark-capable |
+| moonshotai/kimi-k3 | Preferred paid coding, debugging, architecture, and long-horizon escalation |
 
 Current prices must be checked at execution time. The purchase-request ceiling overrides model/provider defaults.
 
-The table above is retained for comparison only. The Studio Director's named-model restriction controls actual usage.
+The Director selected Kimi K3 based on successful Ms. Pac-Man development experience. Its cost comparison is against Anthropic's current flagship tier; it need not be the cheapest paid model in the catalog.
 
 ## Default routing
 
@@ -34,4 +33,4 @@ The table above is retained for comparison only. The Studio Director's named-mod
 4. Use the Director-named paid OpenRouter model only when free/local/included routes are inadequate and the call fits PR-0001.
 5. Compile, test, or independently review all material output.
 
-Current proposed free OpenRouter benchmark: `moonshotai/kimi-k2.6:free`. Current paid-model name supplied by the Director is “MoonshotAI: Kimi A3,” which requires exact-slug confirmation before use.
+Current free OpenRouter benchmark: `moonshotai/kimi-k2.6:free`. Approved paid model: `moonshotai/kimi-k3`.

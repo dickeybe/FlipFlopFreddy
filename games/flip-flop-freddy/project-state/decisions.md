@@ -11,3 +11,4 @@
 | D-007 | 2026-08-20 | Approve PR-0001 up to USD $2.00 for controlled OpenRouter benchmarks through Milestone 1, expiring 2026-10-01 | Approved | Studio Director approval |
 | D-008 | 2026-08-20 | Increase PR-0001 ceiling to USD $10.00 and restrict OpenRouter use to Director-named models from prior Ms. Pac-Man experience | Approved; model names pending | Studio Director approval |
 | D-009 | 2026-08-20 | Prefer capable free OpenRouter models before metered models | Approved | Studio Director instruction |
+| D-010 | 2026-08-20 | Confirm `moonshotai/kimi-k3` as preferred paid OpenRouter model; cost comparison is against Anthropic flagship models | Approved | Studio Director clarification |
