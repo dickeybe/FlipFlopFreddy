@@ -5,7 +5,7 @@ baseline_specification: docs/governance/studio-bootstrap-specification-v1.0.md
 automatic_spending_authority_usd: 0
 paid_api_use_authorized: false
 external_publication_authorized: false
-current_work_package: repository-bootstrap
+current_work_package: model-routing-baseline-and-smallest-playable-specification
 next_gate: milestone-0-director-review
 updated: 2026-08-20
 

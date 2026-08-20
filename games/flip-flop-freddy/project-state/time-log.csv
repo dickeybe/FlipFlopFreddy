@@ -1,2 +1,2 @@
 date,person_or_agent,role,milestone,work_package,duration_minutes,provider,model,notes
-
+2026-08-20,Codex,Producer/Technical Architect,Milestone 0,repository-bootstrap-and-environment-inventory,20,ChatGPT/Codex,included-session,Created repository foundation and performed read-only environment inventory; direct monetary cost USD 0
