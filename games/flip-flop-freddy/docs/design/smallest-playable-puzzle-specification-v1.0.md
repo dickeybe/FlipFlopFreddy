@@ -1,9 +1,11 @@
 # Smallest Playable Puzzle Specification
 
-**Version:** 0.1  
-**Status:** Proposed for Studio Director review  
+**Version:** 1.0  
+**Status:** Approved for architecture planning  
 **Milestone:** 2 — Smallest Playable Puzzle  
 **Working title:** The First Flip
+
+**Approval record:** Approved by the Studio Director in the Codex task on 2026-08-20 with the instruction “please proceed.” This approval authorizes architecture planning only; it does not authorize paid assets, external publication, or expansion beyond the specified slice.
 
 ## 1. Purpose
 
@@ -205,11 +207,7 @@ Names may change in the architecture ADR, but observable meanings and order must
 4. Which objective families create sufficient depth for mechanical viability?
 5. What target turn and level duration supports the intended commercial price?
 
-## 16. Approval requested
+## 16. Approval and change control
 
-Approval authorizes architecture and planning for this slice, not Unity implementation, paid assets, or publication.
-
-Suggested response:
-
-`APPROVE Smallest Playable Puzzle Specification v0.1 for architecture planning.`
+The specification is approved for architecture planning. Material changes to rules, scope, acceptance tests, or exclusions require a recorded revision and Studio Director approval.
 
