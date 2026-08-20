@@ -4,4 +4,6 @@ date,run_id,work_package,task_class,provider,model,metered,authorization,duratio
 2026-08-20,MB-002B,model-routing-baseline,design-critique,Ollama,gpt-oss:20b,false,local-no-cost,2.90,,250,USD,0,0,failed,1,"Empty final response"
 2026-08-20,MB-002C,model-routing-baseline,design-critique,Ollama,gpt-oss:20b,false,local-no-cost,8.09,,800,USD,0,0,failed,1,"Length stop after thinking; empty final response"
 2026-08-20,MB-002D,model-routing-baseline,format-control,Ollama,gpt-oss:20b,false,local-no-cost,1.13,72,35,USD,0,0,passed,1,"Exact OK control succeeded"
-
+2026-08-20,SMOKE-001,approved-model-install,format-control,Ollama,qwen2.5-coder:14b,false,local-no-cost,3.60,,1,USD,0,0,passed,1,"Returned exact READY response"
+2026-08-20,SMOKE-002A,approved-model-install,format-control,Ollama,qwen3.5:9b,false,local-no-cost,24.30,,100,USD,0,0,failed,1,"Reasoning exhausted small output budget; empty response"
+2026-08-20,SMOKE-002B,approved-model-install,format-control,Ollama,qwen3.5:9b,false,local-no-cost,2.36,,145,USD,0,0,passed,1,"Returned exact READY with adequate reasoning/output budget"

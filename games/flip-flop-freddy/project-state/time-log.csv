@@ -1,3 +1,4 @@
 date,person_or_agent,role,milestone,work_package,duration_minutes,provider,model,notes
 2026-08-20,Codex,Producer/Technical Architect,Milestone 0,repository-bootstrap-and-environment-inventory,20,ChatGPT/Codex,included-session,Created repository foundation and performed read-only environment inventory; direct monetary cost USD 0
 2026-08-20,Codex,Producer/Game Designer/Model Router,Milestone 0,model-routing-baseline-and-smallest-playable-specification,30,ChatGPT/Codex and Ollama,included-session plus local models,Produced routing evidence and proposed first-playable rules; direct monetary cost USD 0
+2026-08-20,Codex,Model Router/Financial Controller,Milestone 0,approved-model-install-and-openrouter-authorization,20,ChatGPT/Codex and Ollama,included-session plus local models,Installed and smoke-tested approved local models and recorded PR-0001; direct monetary cost USD 0
