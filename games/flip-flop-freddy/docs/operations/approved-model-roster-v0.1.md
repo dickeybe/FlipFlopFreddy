@@ -29,6 +29,9 @@ The table above is retained for comparison only. The Studio Director's named-mod
 ## Default routing
 
 1. Use the smallest benchmarked local model that meets the task class.
-2. Use included Codex capacity for integration, higher-risk work, and Director-facing synthesis.
-3. Use an approved OpenRouter candidate only when local/included routes are inadequate and the call fits PR-0001.
-4. Compile, test, or independently review all material output.
+2. When OpenRouter is needed, use a capable free model before any metered model.
+3. Use included Codex capacity for integration, higher-risk work, and Director-facing synthesis.
+4. Use the Director-named paid OpenRouter model only when free/local/included routes are inadequate and the call fits PR-0001.
+5. Compile, test, or independently review all material output.
+
+Current proposed free OpenRouter benchmark: `moonshotai/kimi-k2.6:free`. Current paid-model name supplied by the Director is “MoonshotAI: Kimi A3,” which requires exact-slug confirmation before use.

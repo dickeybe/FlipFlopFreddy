@@ -18,6 +18,7 @@
 - **Credential policy:** Key must remain in user-level secret storage and must never enter Git, chat, logs, builds, or client-side code
 - **Preconditions before first call:** Record the specific Director-approved model slug(s); record approximate existing balance; configure key securely; verify cost capture; run one capped smoke request
 - **Actual spend to date:** USD $0.00
+- **Routing rule:** Use a capable free OpenRouter model first. Escalate to the Director-named paid model only when the free result fails the task acceptance criteria or benchmark threshold.
 
 ## Previously proposed candidate models
 
@@ -28,3 +29,5 @@
 Adding another paid model requires a recorded amendment or a new purchase request.
 
 **Director restriction added 2026-08-20:** The Studio Director wants OpenRouter usage restricted to specific model(s) that previously performed well during the Ms. Pac-Man project. No OpenRouter call is authorized until those model names/slugs are recorded. The previously proposed candidates are not defaults under this restriction.
+
+**Name verification pending:** The Director supplied “MoonshotAI: Kimi A3.” No exact `Kimi A3` slug was found in the current OpenRouter catalog. Likely candidates include `moonshotai/kimi-k3`, but substitution requires Director confirmation. `moonshotai/kimi-k2.6:free` is the proposed first free benchmark.

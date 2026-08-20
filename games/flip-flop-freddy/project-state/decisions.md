@@ -10,3 +10,4 @@
 | D-006 | 2026-08-20 | Install Qwen 2.5 Coder 14B and Qwen 3.5 9B as local benchmark candidates | Approved | Studio Director approval |
 | D-007 | 2026-08-20 | Approve PR-0001 up to USD $2.00 for controlled OpenRouter benchmarks through Milestone 1, expiring 2026-10-01 | Approved | Studio Director approval |
 | D-008 | 2026-08-20 | Increase PR-0001 ceiling to USD $10.00 and restrict OpenRouter use to Director-named models from prior Ms. Pac-Man experience | Approved; model names pending | Studio Director approval |
+| D-009 | 2026-08-20 | Prefer capable free OpenRouter models before metered models | Approved | Studio Director instruction |
