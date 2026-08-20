@@ -5,6 +5,6 @@ baseline_specification: games/flip-flop-freddy/docs/design/smallest-playable-puz
 automatic_spending_authority_usd: 0
 paid_api_use_authorized: false
 external_publication_authorized: false
-current_work_package: director-review-first-playable-architecture-v0.1
+current_work_package: WP-0101-unity-shell
 next_gate: milestone-0-director-review
 updated: 2026-08-20

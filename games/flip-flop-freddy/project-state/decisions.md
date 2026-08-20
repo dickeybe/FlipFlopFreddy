@@ -15,3 +15,4 @@
 | D-011 | 2026-08-20 | Record OpenRouter balance of USD $16.15 while limiting project authority to PR-0001's USD $10.00 ceiling | Approved | Studio Director balance report |
 | D-012 | 2026-08-20 | Approve Smallest Playable Puzzle Specification v1.0 for architecture planning | Approved | Studio Director instruction to proceed |
 | D-013 | 2026-08-20 | Activate OpenRouter under PR-0001 using ignored local secret storage; use Cohere North Mini Code as current verified free route and Kimi K3 as paid escalation | Approved/verified | Director authorization and smoke-test evidence |
+| D-014 | 2026-08-20 | Approve First Playable Architecture v0.1 and Unity 6000.0.42f1 for implementation | Approved | Studio Director explicit approval |
