@@ -18,7 +18,7 @@ PR-0001 authorizes up to USD $10.00 total OpenRouter consumption under its limit
 
 | Approved model | Intended use |
 |---|---|
-| moonshotai/kimi-k2.6:free | First OpenRouter attempt when available and benchmark-capable |
+| cohere/north-mini-code:free | Currently verified free coding route; availability/rate limits may change |
 | moonshotai/kimi-k3 | Preferred paid coding, debugging, architecture, and long-horizon escalation |
 
 Current prices must be checked at execution time. The purchase-request ceiling overrides model/provider defaults.
@@ -33,4 +33,4 @@ The Director selected Kimi K3 based on successful Ms. Pac-Man development experi
 4. Use the Director-named paid OpenRouter model only when free/local/included routes are inadequate and the call fits PR-0001.
 5. Compile, test, or independently review all material output.
 
-Current free OpenRouter benchmark: `moonshotai/kimi-k2.6:free`. Approved paid model: `moonshotai/kimi-k3`.
+Current verified free OpenRouter route: `cohere/north-mini-code:free`. Approved paid model: `moonshotai/kimi-k3`.
