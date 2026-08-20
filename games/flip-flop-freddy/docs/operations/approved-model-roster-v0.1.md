@@ -14,9 +14,9 @@ Installation and smoke testing incurred USD $0 direct monetary cost. Neither mod
 
 ## Hosted escalation candidates
 
-PR-0001 authorizes up to USD $2.00 total OpenRouter consumption under its limits. No call is permitted until secure key configuration and the existing-balance record are complete.
+PR-0001 authorizes up to USD $10.00 total OpenRouter consumption under its limits. No call is permitted until the Studio Director names the permitted model(s), secure key configuration is complete, and the existing-balance record is complete.
 
-| Model | Intended use |
+| Previously proposed model | Intended use |
 |---|---|
 | qwen/qwen3-coder-30b-a3b-instruct | Routine hosted code escalation |
 | qwen/qwen3-coder-next | Harder agentic/multi-file coding |
@@ -24,10 +24,11 @@ PR-0001 authorizes up to USD $2.00 total OpenRouter consumption under its limits
 
 Current prices must be checked at execution time. The purchase-request ceiling overrides model/provider defaults.
 
+The table above is retained for comparison only. The Studio Director's named-model restriction controls actual usage.
+
 ## Default routing
 
 1. Use the smallest benchmarked local model that meets the task class.
 2. Use included Codex capacity for integration, higher-risk work, and Director-facing synthesis.
 3. Use an approved OpenRouter candidate only when local/included routes are inadequate and the call fits PR-0001.
 4. Compile, test, or independently review all material output.
-
