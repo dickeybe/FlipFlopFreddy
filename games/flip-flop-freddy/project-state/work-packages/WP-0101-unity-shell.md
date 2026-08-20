@@ -1,6 +1,6 @@
 # Work Package WP-0101 — Unity Shell
 
-- **Status:** In Progress
+- **Status:** Blocked — awaiting interactive Unity Hub license/project initialization
 - **Owner/role:** Unity Engineer / Technical Architect
 - **Milestone:** 1 — Technical Walking Skeleton
 - **Objective:** Create a reproducible Unity 6000.0.42f1 project shell with architectural folder boundaries and evidence that the editor can open it in batch mode.
@@ -21,5 +21,12 @@
 
 ## Completion record
 
-To be filled after verification.
-
+- **Attempt 1:** Unity returned exit code 0 after a cache-database exception but created no project.
+- **Mitigation:** Granted narrowly scoped Unity Local/Roaming cache access.
+- **Attempt 2:** Cache initialization advanced and Unity launched its Licensing Client, but IPC connection to `LicenseClient-dicke` timed out after 60 seconds.
+- **Editor result:** Exit code 199; no Unity project created.
+- **Cause:** Codex executes as an isolated Windows sandbox identity and cannot complete the interactive Unity Hub licensing channel owned by the Studio Director's desktop session.
+- **Required action:** Studio Director creates/opens the project once through the licensed Unity Hub using Unity 6000.0.42f1 at the approved path. Codex then resumes structural setup and verification.
+- **Files/state changed by Unity:** None.
+- **Direct monetary cost:** USD $0.
+- **Paid model usage:** None.
