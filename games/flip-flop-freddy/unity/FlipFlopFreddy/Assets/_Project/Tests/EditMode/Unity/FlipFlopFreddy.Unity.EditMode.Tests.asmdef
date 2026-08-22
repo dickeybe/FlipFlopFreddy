@@ -1,0 +1,15 @@
+{
+  "name": "FlipFlopFreddy.Unity.EditMode.Tests",
+  "rootNamespace": "FlipFlopFreddy.Unity.EditMode.Tests",
+  "references": ["FlipFlopFreddy.Domain", "FlipFlopFreddy.Application", "FlipFlopFreddy.Unity", "FlipFlopFreddy.Editor"],
+  "includePlatforms": ["Editor"],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": ["UNITY_INCLUDE_TESTS"],
+  "versionDefines": [],
+  "noEngineReferences": false,
+  "optionalUnityReferences": ["TestAssemblies"]
+}

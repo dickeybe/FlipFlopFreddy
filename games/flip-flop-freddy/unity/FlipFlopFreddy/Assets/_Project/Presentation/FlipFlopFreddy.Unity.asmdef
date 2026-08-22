@@ -1,7 +1,7 @@
 {
   "name": "FlipFlopFreddy.Unity",
   "rootNamespace": "FlipFlopFreddy.Unity",
-  "references": ["FlipFlopFreddy.Domain", "FlipFlopFreddy.Application"],
+  "references": ["FlipFlopFreddy.Domain", "FlipFlopFreddy.Application", "Unity.InputSystem"],
   "includePlatforms": [],
   "excludePlatforms": [],
   "allowUnsafeCode": false,

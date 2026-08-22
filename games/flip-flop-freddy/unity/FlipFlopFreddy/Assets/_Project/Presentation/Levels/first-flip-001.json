@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "levelId": "first-flip-001",
+  "levelVersion": 1,
+  "width": 4,
+  "height": 4,
+  "initialFlips": 4,
+  "previewSeconds": 3.0,
+  "panels": [
+    { "x": 0, "y": 0, "content": "Key" },
+    { "x": 1, "y": 0, "content": "Exit" },
+    { "x": 2, "y": 0, "content": "ExtraFlip" },
+    { "x": 3, "y": 0, "content": "Empty" },
+    { "x": 0, "y": 1, "content": "Empty" },
+    { "x": 1, "y": 1, "content": "Empty" },
+    { "x": 2, "y": 1, "content": "Empty" },
+    { "x": 3, "y": 1, "content": "Empty" },
+    { "x": 0, "y": 2, "content": "Empty" },
+    { "x": 1, "y": 2, "content": "Empty" },
+    { "x": 2, "y": 2, "content": "Empty" },
+    { "x": 3, "y": 2, "content": "Empty" },
+    { "x": 0, "y": 3, "content": "Empty" },
+    { "x": 1, "y": 3, "content": "Empty" },
+    { "x": 2, "y": 3, "content": "Empty" },
+    { "x": 3, "y": 3, "content": "Empty" }
+  ]
+}
