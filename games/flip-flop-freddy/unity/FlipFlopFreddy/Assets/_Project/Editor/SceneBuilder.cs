@@ -148,6 +148,12 @@ namespace FlipFlopFreddy.EditorTools
             // Wire references via SerializedObject
             WireReferences(bootstrapper, boardView, hudView, presenter, panelPrefab.GetComponent<PanelView>(), containerGo.transform, freddyView, reactionPlayer);
 
+            // Integrate the corrected Freddy character into the already-open generated scene so
+            // every rebuilt playable scene includes Freddy3D. Reuses the shared asset pipeline and
+            // in-scene wiring; no scene reopen/rebuild recursion.
+            var freddyPrefab = FreddyCharacterIntegration.EnsureAssets();
+            FreddyCharacterIntegration.IntegrateIntoOpenScene(freddyPrefab, scene);
+
             // Save scene
             EditorSceneManager.SaveScene(scene, ScenePath);
             AssetDatabase.SaveAssets();

@@ -14,15 +14,19 @@ namespace FlipFlopFreddy.Unity
         [SerializeField] private Image bodyImage;
         [SerializeField] private Text stateLabel;
         [SerializeField] private GameObject keyProp;
+        [SerializeField] private Animator freddyAnimator;
+        [SerializeField] private GameObject freddyModelRoot;
 
         private FreddyReaction currentReaction = FreddyReaction.Idle;
 
         public FreddyReaction CurrentReaction => currentReaction;
         public bool IsConfigured => bodyImage != null && stateLabel != null;
         public bool IsKeyPropVisible => keyProp != null && keyProp.activeSelf;
+        public bool HasAnimatedCharacter => freddyAnimator != null;
 
         /// <summary>
         /// Explicit configuration API for tests/builder. Serialized references persist in scene/prefab.
+        /// Placeholder behavior is unchanged and remains the fallback when no 3D character is configured.
         /// </summary>
         public void Configure(Image body, Text label, GameObject keyPlaceholder = null)
         {
@@ -32,8 +36,20 @@ namespace FlipFlopFreddy.Unity
         }
 
         /// <summary>
+        /// Configures the optional animated 3D Freddy character. When set, reactions drive the
+        /// Animator states; the UGUI placeholder remains configured as a fallback and is not
+        /// removed. Passing null animator clears the animated character.
+        /// </summary>
+        public void ConfigureAnimatedCharacter(Animator animator, GameObject modelRoot = null)
+        {
+            freddyAnimator = animator;
+            freddyModelRoot = modelRoot;
+        }
+
+        /// <summary>
         /// Shows the placeholder state for a reaction. Distinct color, label, and scale per state
-        /// so every reaction is visually distinguishable.
+        /// so every reaction is visually distinguishable. When an animated character is configured,
+        /// the corresponding animation state is also triggered.
         /// </summary>
         public void ShowReaction(FreddyReaction reaction)
         {
@@ -42,6 +58,7 @@ namespace FlipFlopFreddy.Unity
 
             currentReaction = reaction;
             ApplyVisuals(reaction);
+            ApplyAnimation(reaction);
         }
 
         /// <summary>
@@ -53,6 +70,33 @@ namespace FlipFlopFreddy.Unity
             currentReaction = FreddyReaction.Idle;
             if (keyProp != null) keyProp.SetActive(false);
             if (IsConfigured) ApplyVisuals(FreddyReaction.Idle);
+            ApplyAnimation(FreddyReaction.Idle);
+        }
+
+        private void ApplyAnimation(FreddyReaction reaction)
+        {
+            if (freddyAnimator == null) return;
+            freddyAnimator.Play(AnimationStateFor(reaction), 0, 0f);
+        }
+
+        /// <summary>
+        /// Maps every FreddyReaction to its Animator state name. Total mapping; unknown reactions throw.
+        /// </summary>
+        public static string AnimationStateFor(FreddyReaction reaction)
+        {
+            switch (reaction)
+            {
+                case FreddyReaction.Idle: return "Freddy_Idle";
+                case FreddyReaction.FlipAnticipation: return "Freddy_Anticipation";
+                case FreddyReaction.EmptyReaction: return "Freddy_Empty";
+                case FreddyReaction.ExtraFlipReaction: return "Freddy_ExtraFlip";
+                case FreddyReaction.KeyReaction: return "Freddy_Key";
+                case FreddyReaction.LockedExitReaction: return "Freddy_Locked";
+                case FreddyReaction.ExitUnlockedReaction: return "Freddy_Unlocked";
+                case FreddyReaction.WinCelebration: return "Freddy_Win";
+                case FreddyReaction.LossReaction: return "Freddy_Loss";
+                default: throw new ArgumentOutOfRangeException(nameof(reaction), reaction, "Unknown reaction.");
+            }
         }
 
         private void ApplyVisuals(FreddyReaction reaction)

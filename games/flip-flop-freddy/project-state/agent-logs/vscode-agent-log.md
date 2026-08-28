@@ -4,6 +4,143 @@ Newest entries at top. No credentials, tokens, private keys, personal data, or f
 
 ---
 
+## 2026-08-28 — WP-0107 accepted — Complete
+
+- **Objective:** Record Studio Director formal acceptance of WP-0107.
+- **Action completed:** Recorded the Director's decision: "As Studio Director, I accept WP-0107 based on 109 automated tests passed, 0 failed, and successful manual verification of Freddy's colors, reaction animations, scene persistence, and Restart-to-Idle behavior. The temporary hand/finger quality and final placement refinement are accepted as future cleanup." WP-0107 status set to "Accepted — Complete" with acceptance date 2026-08-28. Temporary hand/finger quality and final placement refinement recorded as accepted deferred cleanup, not blockers. Verification evidence and chronological work records preserved. Cost record preserved: metered Kimi authorized within the cumulative USD $30.00 cap; exact incremental spend unknown pending OpenRouter review. No code, assets, scene, tests, packages, or settings modified. WP-0108 not started or planned.
+- **Files created/modified:**
+  - `project-state/work-packages/WP-0107-freddy-character-assets.md`
+  - `project-state/agent-logs/vscode-agent-log.md` (this entry)
+- **Commands/tests run:** None; record-only acceptance.
+- **Model/provider:** GitHub Copilot / MoonshotAI Kimi K3.
+- **Cumulative cost:** Metered Kimi within cumulative USD $30.00 cap; exact incremental spend unknown pending OpenRouter activity review.
+- **Risks/errors:** None; WP-0107 accepted.
+- **Next intended action:** Stop. Await Director direction before any further work package.
+- **Director decision needed:** None for WP-0107.
+
+---
+
+## 2026-08-28 — WP-0107 records-only consistency correction
+
+- **Objective:** Align WP-0107 top-level Objective, Authorization, Cost classification, In scope, Out of scope, Acceptance criteria, and Risks/unresolved decisions with the completed and verified work. Records only; no implementation, assets, scene, tests, packages, or settings modified.
+- **Action completed:** Objective now covers locally generated geometry, corrected color/UV assets, rigging, nine reaction animations, reusable prefab/controller, and playable-scene integration. Authorization includes the Director's later approval to proceed with the selected prototype, the temporary three-finger/hand-quality limitation, and playable-scene integration. Cost classification distinguishes $0 local Modly/Blender generation from metered Kimi integration work within the cumulative $30 cap (exact incremental spend unknown pending OpenRouter review; no auto top-up or additional purchase authorized). In scope lists the actually completed work; Out of scope retains only remaining production refinement and unrelated gameplay changes. Acceptance criteria rewritten and marked satisfied per the recorded evidence (corrected import, humanoid/nine clips, reusable controller/prefab, total reaction mapping, deterministic SceneBuilder persistence, 74 EditMode + 35 PlayMode passing, manual reactions and Restart-to-Idle, provenance/cost/limitations/rollback recorded). Obsolete "will Freddy become 3D" unresolved decision removed. Chronological work records preserved, including the genuinely $0 local generation record from 2026-08-27. Status remains "Verification complete — pending Studio Director acceptance".
+- **Files created/modified:**
+  - `project-state/work-packages/WP-0107-freddy-character-assets.md`
+  - `project-state/agent-logs/vscode-agent-log.md` (this entry)
+- **Commands/tests run:** None; record-only correction.
+- **Model/provider:** GitHub Copilot / MoonshotAI Kimi K3.
+- **Cumulative cost:** Metered Kimi within cumulative USD $30.00 cap; exact incremental spend unknown pending OpenRouter activity review.
+- **Risks/errors:** None; records corrected.
+- **Next intended action:** Stop for Keep/Undo review.
+- **Director decision needed:** Keep or undo the consistency correction; WP-0107 milestone acceptance still pending.
+
+---
+
+## 2026-08-28 — WP-0107 verification evidence recorded (109/109)
+
+- **Objective:** Record Director-reported WP-0107 verification; records only, no implementation changes.
+- **Action completed:** Recorded verification evidence: EditMode 74 passed / 0 failed with `Freddy3D` present after the suite rebuilt the playable scene; PlayMode 35 passed / 0 failed with `Freddy3D` present afterward; total 109/0. Manual Play Mode verification confirmed: Freddy visible with corrected colors; reaction animations move as expected during gameplay; restart returns Freddy cleanly to Idle without disappearing or sticking; earlier Freddy assets preserved for rollback; temporary hand/finger quality accepted as future refinement. Metered Kimi usage authorized within the cumulative $30 cap; exact incremental spend unknown pending OpenRouter review. WP-0107 status set to "Verification complete — pending Studio Director acceptance". Milestone acceptance NOT claimed. Implementation code unchanged.
+- **Files created/modified:**
+  - `project-state/work-packages/WP-0107-freddy-character-assets.md`
+  - `project-state/agent-logs/vscode-agent-log.md` (this entry)
+- **Commands/tests run:** None by agent; Director-reported results recorded.
+- **Model/provider:** GitHub Copilot / MoonshotAI Kimi K3.
+- **Cumulative cost:** Metered Kimi within cumulative USD $30.00 cap; exact incremental spend unknown pending OpenRouter activity review.
+- **Risks/errors:** None recorded.
+- **Next intended action:** Stop for Keep/Undo review. Await Director acceptance decision.
+- **Director decision needed:** Grant or withhold WP-0107 milestone acceptance.
+
+---
+
+## 2026-08-28 — WP-0107 manual Integrate() save path corrected (pre-Keep)
+
+- **Objective:** Fix the manual menu path leaving the scene unmarked/unsaved after integration.
+- **Action completed:** `Integrate()` now, after successful integration: marks the scene dirty, saves explicitly to `ScenePath`, saves generated assets, leaves the scene open, and logs success only after saving succeeds. No saving added inside `IntegrateIntoOpenScene()` — `SceneBuilder` owns that lifecycle during generation. All other code and documentation preserved. Tests and menu command not run.
+- **Files created/modified:**
+  - `Assets/_Project/Editor/FreddyCharacterIntegration.cs` (manual Integrate() save path)
+  - `project-state/work-packages/WP-0107-freddy-character-assets.md`
+  - `project-state/agent-logs/vscode-agent-log.md` (this entry)
+- **Commands/tests run:** Language-server diagnostics — no errors. Unity Test Runner NOT run; menu command NOT executed.
+- **Model/provider:** GitHub Copilot / MoonshotAI Kimi K3.
+- **Cumulative cost:** Metered Kimi within cumulative USD $30.00 cap; exact incremental spend unknown pending OpenRouter activity review.
+- **Risks/errors:** None; lifecycle correction only.
+- **Next intended action:** Stop for Keep/Undo review.
+- **Director decision needed:** Keep or undo the save-path correction.
+
+---
+
+## 2026-08-28 — WP-0107 scene-generation persistence fix (pre-Keep)
+
+- **Objective:** Fix confirmed defect: `SceneBuilder.BuildScene()` rebuilt the playable scene with the legacy cube placeholder and no `Freddy3D`, so running the EditMode suite removed the corrected Freddy model and cleared `FreddyView`'s animated-character references.
+- **Action completed:** (1) `FreddyCharacterIntegration` refactored for reuse: `EnsureAssets()` (validation + controller + prefab) and `IntegrateIntoOpenScene(prefab, scene)` (Freddy3D add/replace, Animator→FreddyView wiring, legacy body Image disabled; no scene lifecycle management). (2) Removed unsupported close-last-loaded-scene behavior — a scene opened `Single` remains open after integration. (3) `SceneBuilder.BuildScene()` now integrates the corrected Freddy into its already-open generated scene before saving: `Freddy3D` exactly once from `Freddy_SelectedPlaceholder.prefab` at (6.5, -3.65, 5) rotY 180 scale 1.35; Animator connected to generated `FreddyView`; legacy body Image disabled but retained. No recursive rebuild/reopen; unrelated content untouched. (4) `SceneBuilderValidationTests` extended: Freddy3D exactly once with placement, `HasAnimatedCharacter` true, serialized animator/model-root survive reload, legacy body Image disabled, controller has nine logical states. (5) Unity tests NOT run; Play Mode not entered; no verification claim.
+- **Files created/modified:**
+  - `Assets/_Project/Editor/FreddyCharacterIntegration.cs`
+  - `Assets/_Project/Editor/SceneBuilder.cs`
+  - `Assets/_Project/Tests/EditMode/Unity/SceneBuilderValidationTests.cs`
+  - `project-state/work-packages/WP-0107-freddy-character-assets.md`
+  - `project-state/agent-logs/vscode-agent-log.md` (this entry)
+- **Commands/tests run:** Language-server diagnostics — no errors. Unity Test Runner NOT run.
+- **Model/provider:** GitHub Copilot / MoonshotAI Kimi K3.
+- **Cumulative cost:** Metered Kimi within cumulative USD $30.00 cap; exact incremental spend unknown pending OpenRouter activity review.
+- **Risks/errors:** Scene-generation integration unverified until Unity runs.
+- **Next intended action:** Stop for Keep/Undo review. Director runs Unity verification after Keep.
+- **Director decision needed:** Keep or undo the persistence fix.
+
+---
+
+## 2026-08-28 — WP-0107 cost classification corrected (records only)
+
+- **Objective:** Correct the inaccurate $0/no-paid-service cost record for the WP-0107 VS Code integration work.
+- **Action completed:** Recorded that this work used metered MoonshotAI Kimi K3 under the Studio Director's approved cumulative USD $30.00 cap; exact incremental cost unknown until checked in OpenRouter activity; no additional purchase, auto top-up, or other paid service was authorized or used. Code and tests preserved exactly as currently proposed; records corrected only.
+- **Files created/modified:**
+  - `project-state/work-packages/WP-0107-freddy-character-assets.md`
+  - `project-state/agent-logs/vscode-agent-log.md` (this entry)
+- **Commands/tests run:** None; record-only correction.
+- **Model/provider:** GitHub Copilot / MoonshotAI Kimi K3.
+- **Cumulative cost:** Metered Kimi within cumulative USD $30.00 cap; exact incremental cost unknown pending OpenRouter activity review.
+- **Risks/errors:** None; records corrected.
+- **Next intended action:** Stop for Keep/Undo review.
+- **Director decision needed:** Keep or undo the cost correction.
+
+---
+
+## 2026-08-28 — WP-0107 clip-name normalization correction (pre-Keep)
+
+- **Objective:** Correct animation-clip name handling for armature-prefixed FBX clip names before Keep.
+- **Action completed:** (1) `FreddyCharacterIntegration.NormalizeClipName` added: suffix after final `|`; both `Freddy_Idle` and `Freddy_Rig|Freddy_Idle` resolve to logical `Freddy_Idle`. (2) `ValidateModelAndClips` now keys clips by normalized logical name; exactly one imported clip per logical name; clear errors on missing logical clips, duplicate normalized names, or unexpected additional non-preview clips. (3) Animator Controller state names remain exactly `Freddy_Idle`…`Freddy_Loss`. (4) Tests updated: clip-set validation normalizes without assuming unprefixed AssetDatabase names; new prefixed/unprefixed normalization cases; new validation-resolves-either-form test (10 tests total). (5) Assembly access confirmed: `FlipFlopFreddy.Unity.EditMode.Tests.asmdef` already references `FlipFlopFreddy.Editor`; `FreddyCharacterIntegration.cs` sits in `Assets/_Project/Editor` alongside `SceneBuilder.cs` — no placement/reference change needed. (6) Integration menu command NOT executed; Unity tests NOT run.
+- **Files created/modified:**
+  - `Assets/_Project/Editor/FreddyCharacterIntegration.cs` (normalization + validation)
+  - `Assets/_Project/Tests/EditMode/Unity/FreddyCharacterIntegrationTests.cs` (normalization tests)
+  - `project-state/work-packages/WP-0107-freddy-character-assets.md`
+  - `project-state/agent-logs/vscode-agent-log.md` (this entry)
+- **Commands/tests run:** Language-server diagnostics pending. Unity Test Runner NOT run; menu command NOT executed.
+- **Model/provider:** GitHub Copilot / MoonshotAI Kimi K3.
+- **Cumulative cost:** Metered Kimi within cumulative USD $30.00 cap; exact incremental cost unknown pending OpenRouter activity review. No additional purchase, auto top-up, or other paid service authorized or used.
+- **Risks/errors:** None; normalization correction only.
+- **Next intended action:** Stop for Keep/Undo review. Director runs integration menu command, then Unity tests.
+- **Director decision needed:** Keep or undo the normalization correction.
+
+---
+
+## 2026-08-28 — WP-0107 corrected Freddy character integration implemented (menu command NOT executed)
+
+- **Objective:** Integrate the corrected colored Freddy model into the playable scene per Director instruction; $0 cost; no paid/metered services.
+- **Action completed:** (1) `FreddyView` extended with optional serialized `freddyAnimator`/`freddyModelRoot`, `ConfigureAnimatedCharacter(Animator, GameObject)`, and total `AnimationStateFor` mapping (Idle→Freddy_Idle, FlipAnticipation→Freddy_Anticipation, EmptyReaction→Freddy_Empty, ExtraFlipReaction→Freddy_ExtraFlip, KeyReaction→Freddy_Key, LockedExitReaction→Freddy_Locked, ExitUnlockedReaction→Freddy_Unlocked, WinCelebration→Freddy_Win, LossReaction→Freddy_Loss); existing `Configure(Image, Text, GameObject)` API and all placeholder behavior preserved as fallback. (2) New editor utility `FreddyCharacterIntegration` with menu command **Flip-Flop Freddy > Art > Integrate Corrected Freddy Character**: validates corrected FBX + nine clips, creates reusable Animator Controller, creates `Freddy_SelectedPlaceholder.prefab`, adds/replaces only scene object `Freddy3D` at (6.5, -3.65, 5) rotY 180 scale 1.35 (reversible initial placement), connects Animator to existing `FreddyView`, disables only the old colored placeholder body image while retaining fallback references; does not reconstruct unrelated scene content. (3) New `FreddyCharacterIntegrationTests` (8 EditMode tests): model/prefab presence, exactly nine clips, nine controller states, total reaction→animation mapping, required mapping table, fallback validity without 3D model, null-animator clearing. (4) `Freddy_Rigged` and all earlier assets preserved for rollback; domain/rules unchanged; currently modified scene preserved. (5) Integration menu command NOT executed; Play Mode not entered; no other work package begun; no completion or successful-verification claim made.
+- **Files created/modified:**
+  - `Assets/_Project/Presentation/FreddyView.cs` (extended)
+  - `Assets/_Project/Editor/FreddyCharacterIntegration.cs` (new)
+  - `Assets/_Project/Tests/EditMode/Unity/FreddyCharacterIntegrationTests.cs` (new)
+  - `project-state/work-packages/WP-0107-freddy-character-assets.md`
+  - `project-state/agent-logs/vscode-agent-log.md` (this entry)
+- **Commands/tests run:** Language-server diagnostics on all 3 C# files — no errors. Unity Test Runner NOT run; menu command NOT executed.
+- **Model/provider:** GitHub Copilot / MoonshotAI Kimi K3.
+- **Cumulative cost:** Metered Kimi within cumulative USD $30.00 cap; exact incremental cost unknown pending OpenRouter activity review. No additional purchase, auto top-up, or other paid service authorized or used.
+- **Risks/errors:** Initial placement is a reversible starting point for visual review, not final art direction; temporary hand-quality acceptance recorded; two prefab-dependent tests will fail until the Director runs the integration menu command.
+- **Next intended action:** Stop for Keep/Undo review. Director runs the integration menu command, then Unity tests and visual review.
+- **Director decision needed:** Keep or undo; run integration menu command; visual review of placement.
+
+---
+
 ## 2026-08-22 — WP-0105 accepted — Complete
 
 - **Objective:** Record Studio Director acceptance of WP-0105.

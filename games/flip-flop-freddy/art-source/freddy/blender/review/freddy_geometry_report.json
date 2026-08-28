@@ -1,0 +1,17 @@
+{
+  "vertices": 24976,
+  "edges": 74996,
+  "triangles": 49996,
+  "faces": 49996,
+  "connected_components": 1,
+  "boundary_edges": 8,
+  "non_manifold_edges": 12,
+  "loose_edges": 0,
+  "loose_vertices": 0,
+  "bounds_meters": {
+    "x": 0.795772,
+    "y": 0.699202,
+    "z": 2.0
+  },
+  "source": "C:\\GameDev\\GameStudio\\FlipFlopFreddy\\games\\flip-flop-freddy\\unity\\FlipFlopFreddy\\Assets\\_Project\\Art\\Characters\\Freddy\\Models\\Unity\\Freddy_Optimized.obj"
+}

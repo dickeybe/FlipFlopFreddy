@@ -1,0 +1,37 @@
+{
+  "source": "C:\\GameDev\\GameStudio\\FlipFlopFreddy\\games\\flip-flop-freddy\\unity\\FlipFlopFreddy\\Assets\\_Project\\Art\\Characters\\Freddy\\Models\\Unity\\Freddy_Optimized.obj",
+  "cleanup_before": {
+    "vertices": 24976,
+    "faces": 49996,
+    "boundary_edges": 8,
+    "non_manifold_edges": 12
+  },
+  "cleanup_after": {
+    "vertices": 24967,
+    "faces": 49978,
+    "triangles": 49978,
+    "boundary_edges": 8,
+    "non_manifold_edges": 12,
+    "uv_layers": 1
+  },
+  "bones": 21,
+  "actions": [
+    "Freddy_Idle",
+    "Freddy_Anticipation",
+    "Freddy_Empty",
+    "Freddy_ExtraFlip",
+    "Freddy_Key",
+    "Freddy_Locked",
+    "Freddy_Unlocked",
+    "Freddy_Win",
+    "Freddy_Loss"
+  ],
+  "materials": [
+    "Freddy_Skin",
+    "Freddy_Shirt",
+    "Freddy_Shorts",
+    "Freddy_Sandals",
+    "Freddy_Hat"
+  ],
+  "fbx": "C:\\GameDev\\GameStudio\\FlipFlopFreddy\\games\\flip-flop-freddy\\art-source\\freddy\\blender\\rigged\\Freddy_Rigged.fbx"
+}
