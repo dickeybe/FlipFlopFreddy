@@ -68,8 +68,14 @@ namespace FlipFlopFreddy.EditorTools
             hudRect.anchoredPosition = Vector2.zero;
             hudRect.sizeDelta = new Vector2(0f, 100f);
 
-            var objectiveGo = CreateTextElement("ObjectiveText", "Find the Key, then reveal the Exit.", hudGo.transform, new Vector2(0f, -20f));
-            var flipCounterGo = CreateTextElement("FlipCounterText", "Flips: 4", hudGo.transform, new Vector2(0f, -60f));
+            var titleGo = CreateTextElement("GameTitleText", "Flip-Flop Freddy", hudGo.transform, new Vector2(0f, -20f));
+            titleGo.GetComponent<Text>().fontSize = 22;
+            var objectiveGo = CreateTextElement("ObjectiveText", "Find the Key, then reveal the Exit.", hudGo.transform, new Vector2(0f, -48f));
+            var controlsGo = CreateTextElement("ControlsText", "Click a panel to flip it. Find the Key, then the Exit.", hudGo.transform, new Vector2(0f, -72f));
+            controlsGo.GetComponent<Text>().fontSize = 14;
+            var flipCounterGo = CreateTextElement("FlipCounterText", "Flips: 4", hudGo.transform, new Vector2(0f, -92f));
+            flipCounterGo.GetComponent<Text>().fontSize = 14;
+            hudRect.sizeDelta = new Vector2(0f, 116f);
 
             // Terminal overlay
             var terminalGo = new GameObject("TerminalOverlay");
@@ -84,6 +90,10 @@ namespace FlipFlopFreddy.EditorTools
 
             var terminalTextGo = CreateTextElement("TerminalText", "You Win!", terminalGo.transform, new Vector2(0f, 50f));
             var restartButtonGo = CreateButton("RestartButton", "Restart", terminalGo.transform, new Vector2(0f, -50f));
+            var quitButtonGo = CreateButton("QuitButton", "Quit", terminalGo.transform, new Vector2(0f, -130f));
+            var quitControlGo = new GameObject("QuitControl");
+            var quitControl = quitControlGo.AddComponent<QuitControl>();
+            quitButtonGo.GetComponent<Button>().onClick.AddListener(quitControl.Quit);
 
             // Freddy placeholder UI (UGUI primitives only — no external assets)
             var freddyBodyGo = new GameObject("FreddyBody");

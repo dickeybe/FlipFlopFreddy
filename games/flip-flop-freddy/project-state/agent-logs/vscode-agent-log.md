@@ -4,6 +4,182 @@ Newest entries at top. No credentials, tokens, private keys, personal data, or f
 
 ---
 
+## 2026-08-30 — WP-0108 compressed WebGL build published publicly
+
+- **Objective:** Record the Director-authorized compressed Sites deployment and preserve the repository boundary before commit.
+- **Action completed:** A Brotli-compressed WebGL build with Decompression Fallback succeeded (log lines 5237 and 5268). Every hosted file is below Sites' 25 MiB limit. The build responded HTTP 200 locally; the Director reported it ran and authorized public access. Published URL: `https://flip-flop-freddy.bedlam33.chatgpt.site/`.
+- **Verification:** Director reported all EditMode and PlayMode tests passed; exact updated counts were not supplied. Windows standalone smoke and structured viability answers remain pending, so WP-0108 is not complete or accepted.
+- **Repository boundary:** Generated builds remain ignored; the Sites checkout is an isolated nested repository excluded from this commit; experimental Freddy assets remain excluded.
+- **Model/provider:** Codex / OpenAI for deployment coordination; prior implementation used authorized MoonshotAI Kimi.
+- **Cumulative cost:** Kimi authorized only within cumulative USD $60.00 cap; last reported OpenRouter balance $32.80; exact incremental spend unknown; no auto top-up or further purchase authorized.
+- **Risks/errors:** Windows standalone verification and formal viability decision remain open.
+- **Next intended action:** Curated commit and normal push of WP-0108 source/records only. Do not start WP-0109.
+
+---
+
+## 2026-08-29 — WP-0108 WebGL record: incorrect line-total claim removed
+
+- **Objective:** Remove the incorrect claim that `builds/webgl-build.log` contains 8641 lines.
+- **Action completed:** Direct line-aware inspection confirmed line 8756 `WebGL development build succeeded: ...\builds\webgl-dev` and line 8786 `Exiting batchmode successfully now!`. Since line 8786 exceeds the previously claimed total of 8641, that total was wrong and has been removed everywhere. The two verified line citations are preserved; no new total is claimed (none independently established under the same convention). Successful WebGL result, artifact inventory, cleanup record, local HTTP 200 check, remaining browser smoke tests, $60 cap, and no-publication statement all preserved. No code, scenes, settings, artifacts, or Freddy files changed; no Unity/tests/builds/servers run.
+- **Files created/modified:**
+  - `project-state/work-packages/WP-0108-first-playable-build-and-viability-playtest.md`
+  - `project-state/agent-logs/vscode-agent-log.md` (this entry)
+- **Commands/tests run:** None; record-only correction.
+- **Model/provider:** GitHub Copilot / MoonshotAI Kimi K3.
+- **Cumulative cost:** Metered Kimi within cumulative USD $60.00 cap; exact incremental spend unknown.
+- **Risks/errors:** None; record correction only.
+- **Next intended action:** Stop for Keep/Undo review.
+- **Director decision needed:** Keep or undo the correction.
+
+---
+
+## 2026-08-29 — WP-0108 Phase 2 audit and cleanup performed
+
+- **Objective:** Final Phase 2 records and collateral-change audit.
+- **Log verification:** `builds/webgl-build.log` is 8641 lines; success marker at line 8756 (consistent citation).
+- **Tracked settings audit:** five batch-build-modified files were all Unity build-target serialization churn (URP prefilter re-evaluation, volume-profile overrides, runtime-settings list, preloadedAssets re-serialization); all five restored to pre-build Git state: `DefaultVolumeProfile.asset`, `Mobile_RPAsset.asset`, `PC_RPAsset.asset`, `UniversalRenderPipelineGlobalSettings.asset`, `ProjectSettings.asset`. No other user changes touched.
+- **Generated Data folder:** `unity/FlipFlopFreddy/Data` held only Burst artifacts (`lib_burst_generated.cpp`, `lib_burst_generated.wasm` 1.82 MB); absolute-path safety check passed (inside Unity project, not the ignored builds dir); safely removed.
+- **Confirmation:** `builds/webgl-dev` present (19 files) and still Git-ignored; artifacts uncommitted; nothing approaching staging; nothing published/uploaded/hosted; no Freddy/experimental files changed. Remaining modified files are the intentional WP-0108 changes only.
+- **Files created/modified:**
+  - `project-state/work-packages/WP-0108-first-playable-build-and-viability-playtest.md` (audit record)
+  - `project-state/agent-logs/vscode-agent-log.md` (this entry)
+- **Commands/tests run:** Git status/diff/checkout, log line-select, path resolution. No Unity; no tests; no builds.
+- **Model/provider:** GitHub Copilot / MoonshotAI Kimi K3.
+- **Cumulative cost:** Metered Kimi within cumulative USD $60.00 cap; exact incremental spend unknown.
+- **Risks/errors:** None; audit and cleanup complete.
+- **Next intended action:** Stop for Keep/Undo review.
+- **Director decision needed:** Keep or undo the audit corrections.
+
+---
+
+## 2026-08-29 — WP-0108 Phase 2 record corrected: WebGL build SUCCEEDED and locally validated
+
+- **Objective:** Correct the earlier Phase 2 record, which wrongly reported the build as failed/incomplete due to a PowerShell path-handling error that made `builds/webgl-dev` appear empty.
+- **Action completed:** Re-read the full build log (8641 lines): line 8756 records `WebGL development build succeeded: ...\builds\webgl-dev`; shader/scene processing progressed into Unity's Bee incremental player-build pipeline; final work included the WebGL player build program and Burst compiler activity; batch mode exited successfully (return code 0). Verified actual artifacts with `Get-ChildItem -LiteralPath`: `index.html` (0.01 MB), `Build/webgl-dev.loader.js` (0.06 MB), `Build/webgl-dev.framework.js` (0.67 MB), `Build/webgl-dev.data` (14.18 MB), `Build/webgl-dev.wasm` (99.61 MB), `TemplateData/`. Local validation performed: served via temporary `python -m http.server 8931 --bind 127.0.0.1`; `index.html` responded HTTP 200 (7900 bytes, Unity/WebGL content); server stopped. Browser gameplay checks left for the Director. Nothing published/uploaded/hosted. WP-0108 not marked complete.
+- **Files created/modified:**
+  - `project-state/work-packages/WP-0108-first-playable-build-and-viability-playtest.md` (Phase 2 record corrected to success)
+  - `project-state/agent-logs/vscode-agent-log.md` (this entry)
+  - Generated (ignored, uncommitted): `builds/webgl-build.log`, `builds/webgl-dev/` artifacts
+- **Commands/tests run:** Unity batch-mode WebGL build (succeeded); temporary local HTTP server validation (HTTP 200). No Unity tests; no Play Mode.
+- **Model/provider:** GitHub Copilot / MoonshotAI Kimi K3.
+- **Cumulative cost:** Metered Kimi within cumulative USD $60.00 cap; exact incremental spend unknown pending OpenRouter activity review.
+- **Risks/errors:** 99.61 MB wasm is large (initial uncompressed WebGL build) — size consideration, not a defect.
+- **Next intended action:** Stop for Keep/Undo review. Director opens the served build in a browser for gameplay smoke testing.
+- **Director decision needed:** Browser smoke test (loader, first screen, console, input, win/loss/restart, Freddy).
+
+---
+
+## 2026-08-29 — WP-0108 Phase 2 WebGL build attempt FAILED (incomplete build)
+
+- **Objective:** Create and validate the local WebGL development build.
+- **Preflight:** All passed — Unity not running; Unity 6000.5.9f1; WebGL module installed; `EditorBuildSettings.asset` enables only the playable scene; `builds/` Git-ignored; prior suites 109/0 recorded (not re-run).
+- **Build:** Ran `Unity.exe -batchmode -nographics -quit -projectPath <project> -executeMethod FlipFlopFreddy.EditorTools.BuildUtility.BuildWebGLFromCommandLine -logFile builds/webgl-build.log`. Exit code 0 (misleading — process terminated, not finished).
+- **Result: FAILED / INCOMPLETE.** Log ends abruptly during shader compilation (URP UberPost, gles3) with no success/failure/completion marker; `builds/webgl-dev/` is EMPTY (no index.html/loader/framework/data/wasm). No crash dump, no OOM, no compiler error in log. URP preprocess and scene inclusion succeeded; failure occurred in the shader-compile/build phase. No speculative fix attempted per scope.
+- **Local validation:** Not performed — no output to serve.
+- **Publication:** None. Nothing uploaded/deployed/hosted; no public URL.
+- **Files created/modified:**
+  - `project-state/work-packages/WP-0108-first-playable-build-and-viability-playtest.md` (Phase 2 failure record)
+  - `project-state/agent-logs/vscode-agent-log.md` (this entry)
+  - Generated (ignored, uncommitted): `builds/webgl-build.log`, empty `builds/webgl-dev/`
+- **Commands/tests run:** Unity batch-mode WebGL build (failed/incomplete). No Unity tests; no Play Mode.
+- **Model/provider:** GitHub Copilot / MoonshotAI Kimi K3.
+- **Cumulative cost:** Metered Kimi within cumulative USD $60.00 cap; exact incremental spend unknown pending OpenRouter activity review.
+- **Risks/errors:** WebGL build terminates mid-shader-compile without a recorded error; root cause undetermined.
+- **Next intended action:** Stop for Keep/Undo review. Director decides how to diagnose the build termination (e.g., retry, check system resources, or run from the Editor).
+- **Director decision needed:** Investigate/retry the WebGL build.
+
+---
+
+## 2026-08-28 — WP-0108 compile fix: UnityEngine.Application namespace qualification
+
+- **Objective:** Fix compile error CS0234 in `BuildUtility.cs` (line 115): `FlipFlopFreddy.Application` (the project's Application assembly namespace) masked `UnityEngine.Application`, so `Application.dataPath` failed to resolve.
+- **Action completed:** One-line namespace-qualification fix: `Application.dataPath` → `UnityEngine.Application.dataPath`. No change to the build-path design, tests, scenes, Freddy assets, packages, or unrelated files. Diagnostics only; no Unity tests, Play Mode, or builds run.
+- **Files created/modified:**
+  - `Assets/_Project/Editor/BuildUtility.cs` (one-line qualification)
+  - `project-state/agent-logs/vscode-agent-log.md` (this entry)
+- **Commands/tests run:** Language-server diagnostics — no errors. No Unity tests; no builds; no Play Mode.
+- **Model/provider:** GitHub Copilot / MoonshotAI Kimi K3.
+- **Cumulative cost:** Metered Kimi within cumulative USD $60.00 cap; exact incremental spend unknown.
+- **Risks/errors:** None; namespace-qualification fix only.
+- **Next intended action:** Stop for Keep/Undo review.
+- **Director decision needed:** Keep or undo the qualification fix.
+
+---
+
+## 2026-08-28 — WP-0108 final Phase 1 corrections: dataPath root + independent root test (pre-Keep)
+
+- **Objective:** Apply the two remaining Phase 1 review findings: working-directory-independent builds root, and record-accuracy corrections.
+- **Action completed:** (1) `BuildUtility.GetBuildsRoot()` now resolves from `Application.dataPath` ( `<project>/Assets`), not `Directory.GetCurrentDirectory()`; canonical absolute `<repo>/games/flip-flop-freddy/builds`; containment protection preserved; Windows `builds\windows-dev\FlipFlopFreddy.exe`, WebGL `builds\webgl-dev`. (2) New test `BuildsRoot_DoesNotDependOnProcessWorkingDirectory` changes the process working directory to the temp path and proves the root is unchanged, restoring the original directory in `finally`; no side effects left. WP-0108 record corrected: the SampleScene issue is recorded as found-then-corrected; test count updated to 9 with accurate coverage; explicit statement that no Unity tests or builds have run. (3) Diagnostics only; no Unity tests/builds run; no completion claimed.
+- **Files created/modified:**
+  - `Assets/_Project/Editor/BuildUtility.cs` (dataPath-based root)
+  - `Assets/_Project/Tests/EditMode/Unity/BuildUtilityTests.cs` (independence test; now 9)
+  - `project-state/work-packages/WP-0108-first-playable-build-and-viability-playtest.md`
+  - `project-state/agent-logs/vscode-agent-log.md` (this entry)
+- **Commands/tests run:** Language-server diagnostics — no errors. No Unity tests; no builds; no Play Mode.
+- **Model/provider:** GitHub Copilot / MoonshotAI Kimi K3.
+- **Cumulative cost:** Metered Kimi within cumulative USD $60.00 cap; current balance $32.80; exact incremental spend unknown.
+- **Risks/errors:** None; final Phase 1 review corrections.
+- **Next intended action:** Stop for Keep/Undo review.
+- **Director decision needed:** Keep or undo the final corrections.
+
+---
+
+## 2026-08-28 — WP-0108 Phase 1 review corrections (pre-Keep; no builds run)
+
+- **Objective:** Apply Director review corrections to WP-0108 Phase 1 before Keep.
+- **Action completed:** (1) `BuildUtility` rewritten with one canonical absolute builds-root resolver from the Unity project location (`<repo>/games/flip-flop-freddy/builds`; no hard-coded machine prefix, no duplicated `games/flip-flop-freddy` segment); Windows output resolves to `builds/windows-dev/FlipFlopFreddy.exe`, WebGL to `builds/webgl-dev`; absolute paths passed to `BuildPlayerOptions.locationPathName`; containment check rejects outputs escaping the root; helpers exposed for focused tests. (2) Tests corrected: every `EditorBuildSettings.scenes` mutation now captures and restores the complete original list in `finally`; new side-effect-free test asserts committed Build Settings contain exactly the approved enabled playable scene; path tests verify exact destinations, containment, no duplicated segment, and the Windows executable name. (3) `ProjectSettings/EditorBuildSettings.asset` intentionally updated: `Assets/Scenes/FlipFlopFreddy.unity` enabled, `SampleScene.unity` removed; no unrelated settings changed. (4) WP-0108 authoritative Cost classification corrected: cumulative Kimi cap $60 (raised from $30 on 2026-08-28), current OpenRouter balance $32.80, exact incremental spend unknown, no auto top-up or additional purchase authorized. (5) Windows and WebGL module findings retained (both installed). (6) Freddy assets and untracked experimental files untouched; `SceneTemplateSettings.json`, packages, domain rules untouched; WP-0109 not started. (7) No builds, Play Mode, or Unity tests run.
+- **Files created/modified:**
+  - `Assets/_Project/Editor/BuildUtility.cs` (canonical path resolver + containment)
+  - `Assets/_Project/Tests/EditMode/Unity/BuildUtilityTests.cs` (restore semantics + path/containment/committed-settings tests)
+  - `unity/FlipFlopFreddy/ProjectSettings/EditorBuildSettings.asset` (playable scene enabled; SampleScene removed)
+  - `project-state/work-packages/WP-0108-first-playable-build-and-viability-playtest.md` (cost classification corrected)
+  - `project-state/agent-logs/vscode-agent-log.md` (this entry)
+- **Commands/tests run:** Language-server diagnostics — no errors. No builds; no Play Mode; Unity tests NOT run.
+- **Model/provider:** GitHub Copilot / MoonshotAI Kimi K3.
+- **Cumulative cost:** Metered Kimi within cumulative USD $60.00 cap; current balance $32.80; exact incremental spend unknown.
+- **Risks/errors:** None; review corrections only.
+- **Next intended action:** Stop for Keep/Undo review.
+- **Director decision needed:** Keep or undo the corrections.
+
+---
+
+## 2026-08-28 — WP-0108 approved; Phase 1 build readiness implemented (no builds run)
+
+- **Objective:** Record Director approval and implement Phase 1 build readiness.
+- **Director authorization:** WP-0108 approved 2026-08-28; additional $30 Kimi allocation raises cumulative cap from $30 to $60; current OpenRouter balance $32.80; no auto top-up or additional purchase.
+- **Action completed:** (1) Read-only module inspection: Unity 6000.5.9f1; Windows standalone module INSTALLED; WebGL module INSTALLED; nothing installed. (2) `BuildUtility.cs`: deterministic dev-build utility with menu + command-line entry points, scene-inclusion validation, output only under ignored `games/flip-flop-freddy/builds/`, clear failure when module missing; neither build executed. (3) Recorded build-blocking issue: `EditorBuildSettings.asset` lists only `SampleScene.unity`; validation fails clearly until Director enables the playable scene (no settings modified without evidence). (4) Minimal usability additions in `SceneBuilder`: game title, mouse-control instruction, terminal-overlay Quit button via new `QuitControl` (no-op in Editor/WebGL; `Application.Quit()` on standalone; presentation-boundary only). (5) New `BuildUtilityTests` (4 EditMode tests): scene-inclusion validate pass/fail messaging, builds-root constants, QuitControl safe no-op. (6) Freddy assets, Domain/Application, packages, `SceneTemplateSettings.json`, and untracked experimental art-source files untouched; WP-0109 not started. (7) Diagnostics clean; no builds run; no Play Mode; no test-pass claim.
+- **Files created/modified:**
+  - `Assets/_Project/Editor/BuildUtility.cs` (new)
+  - `Assets/_Project/Editor/SceneBuilder.cs` (usability additions)
+  - `Assets/_Project/Presentation/QuitControl.cs` (new)
+  - `Assets/_Project/Tests/EditMode/Unity/BuildUtilityTests.cs` (new)
+  - `project-state/work-packages/WP-0108-first-playable-build-and-viability-playtest.md`
+  - `project-state/agent-logs/vscode-agent-log.md` (this entry)
+- **Commands/tests run:** Language-server diagnostics — no errors. No Unity builds; no Play Mode; Unity tests NOT run.
+- **Model/provider:** GitHub Copilot / MoonshotAI Kimi K3.
+- **Cumulative cost:** Metered Kimi within cumulative USD $60.00 cap; exact incremental spend unknown pending OpenRouter activity review.
+- **Risks/errors:** `EditorBuildSettings.asset` points at `SampleScene.unity`; Director must enable the playable scene before builds (validation fails clearly otherwise).
+- **Next intended action:** Stop for Keep/Undo review. Director enables playable scene in build settings, runs Unity tests, then builds.
+- **Director decision needed:** Keep or undo Phase 1.
+
+---
+
+## 2026-08-28 — WP-0108 first playable build and viability playtest proposal created (planning only)
+
+- **Objective:** Draft the WP-0108 proposal for Studio Director approval; no implementation.
+- **Action completed:** Created WP-0108 proposal carrying forward the unstarted build-and-acceptance intent (originally WP-0106 in First Playable Architecture v0.1 §12) under the Director-requested number WP-0108. Scope: verify build-module availability without installs; Windows development build; WebGL only if the module is already installed (else recorded blocked); builds kept under ignored `games/flip-flop-freddy/builds/` and never committed; smoke-test full game loop outside the Editor; only essential usability fixes; preserve deterministic domain and all 109 tests; structured 9-question Director playtest form; severity-classified known-issues report; concise continue/pivot/stop recommendation with the decision left to the Director. Freddy character refinement explicitly excluded. Cost: build/local testing $0; metered Kimi within the cumulative $30 cap with exact remaining spend unknown; no inference from the $6.37 account balance; no purchases, installs, or auto top-up. No code, Unity assets, scenes, packages, settings, or prior work packages modified. WP-0109+ not planned.
+- **Files created/modified:**
+  - `project-state/work-packages/WP-0108-first-playable-build-and-viability-playtest.md` (new)
+  - `project-state/agent-logs/vscode-agent-log.md` (this entry)
+- **Commands/tests run:** None; planning-only record.
+- **Model/provider:** GitHub Copilot / MoonshotAI Kimi K3.
+- **Cumulative cost:** Metered Kimi within cumulative USD $30.00 cap; exact incremental spend unknown pending OpenRouter activity review.
+- **Risks/errors:** None; proposal only.
+- **Next intended action:** Stop for two-file Keep/Undo review and Studio Director approval. Do not begin implementation.
+- **Director decision needed:** Approve, amend, or reject the WP-0108 proposal.
+
+---
+
 ## 2026-08-28 — WP-0107 accepted — Complete
 
 - **Objective:** Record Studio Director formal acceptance of WP-0107.
