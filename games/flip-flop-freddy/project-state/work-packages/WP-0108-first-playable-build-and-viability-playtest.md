@@ -1,6 +1,6 @@
 # Work Package WP-0108 — First Playable Build and Viability Playtest
 
-- **Status:** Approved — Phase 1 build readiness in progress
+- **Status:** Viability playtest complete — Studio Director directed a pivot; Windows acceptance remains unmet
 - **Director Approval:** 2026-08-28. Additional $30 Kimi allocation authorized, raising the cumulative Kimi cap from $30 to $60. Current OpenRouter balance: $32.80. No auto top-up; no additional purchase authorized.
 - **Owner/role:** Build engineer / QA
 - **Milestone:** 2 — Smallest Playable Puzzle (carries forward the unstarted build-and-acceptance intent originally numbered WP-0106 in First Playable Architecture v0.1 §12, renumbered WP-0108 at Director request)
@@ -189,3 +189,33 @@ Record answers during/after play:
 - **Tests:** The Studio Director reported that all EditMode and PlayMode tests passed. Exact updated suite counts were not supplied, so this record does not invent a new total.
 - **Cost:** Metered Kimi usage remains authorized only within the cumulative USD $60.00 cap. Current OpenRouter balance last reported as $32.80; exact incremental spend remains unknown. No auto top-up or further purchase authorized.
 - **Remaining WP-0108 work:** Windows standalone build/smoke verification and the structured viability-playtest answers remain pending. WP-0108 is not marked complete or accepted.
+
+### Phase 4 — structured Director viability playtest and decision (2026-08-30)
+
+#### Director answers
+
+1. **Was the objective clear?** No. There was no clear path or goal, and feedback did not show how the player was doing.
+2. **Was the preview understandable?** The reveal-and-memorize action was understood, but its purpose needed explanation. The game should explicitly state what to find or establish a Point A-to-Point B goal; important targets should flash or otherwise receive emphasis.
+3. **Did choices feel meaningful or random?** Insufficiently meaningful. A flipped panel did not provide enough interaction or visibly communicate its effect on the overall game.
+4. **Was the flip economy understandable?** Yes. The Director noticed the remaining count and understood why each flip reduced it, but the permitted number felt arbitrary.
+5. **Were win and loss understandable?** Not clearly enough. Freddy's reactions did not communicate the outcome. A win should have unmistakable celebration such as Freddy jumping and confetti; loss also needs distinct feedback.
+6. **Was Freddy helpful, distracting, or neutral?** Mostly neutral and low-value. Freddy would add more value as part of the game board, physically interacting with the player and the consequences of each action.
+7. **Did the player want to try again?** No. Individual rounds did not show progression or contribute to a larger goal.
+8. **Would additional levels/mechanics seem worthwhile?** Yes, when rounds are organized into sets, completing a set unlocks the next set, and performance builds an overall ranking.
+9. **Continue, pivot, or stop?** **Pivot to a more interactive top-down 3D progression concept.** Focus future work on that direction rather than merely polishing the current gray-panel presentation.
+
+#### Known issues
+
+- **P1 — Core objective and progress are unclear:** the player lacks a visible goal path and meaningful status feedback. This blocks acceptance of the present design as a viable gameplay direction.
+- **P1 — Actions lack communicated consequences:** panel flips do not create enough visual, animated, or systemic feedback to feel meaningful.
+- **P1 — No replay/progression motivation:** rounds are isolated; no sets, unlock path, persistent rank, or larger journey encourage another play.
+- **P2 — Freddy is disconnected from play:** reactions are not legible and Freddy is not physically integrated into the board interaction.
+- **P2 — Presentation is visually unengaging:** the board is dominated by gray panels and does not deliver the expected top-down 3D experience.
+- **P2 — Outcome feedback is weak:** win/loss should use unmistakable animation, text, color, effects, and optionally sound.
+- **P2 — Flip allowance feels arbitrary:** its relationship to level design, goal, and intended strategy is not explained.
+
+#### Viability recommendation and Director decision
+
+- **Recommendation:** Pivot. Preserve the deterministic puzzle foundation and proven build pipeline, but validate a more interactive fixed-camera top-down 3D experience before adding content at scale.
+- **Director decision:** Pivot approved in principle through the completed playtest response. A bounded WP-0109 proposal will be prepared for separate approval; no WP-0109 implementation is authorized by this record.
+- **WP-0108 closure note:** The WebGL viability objective and structured playtest are complete. Windows standalone build, one Windows win/loss/restart smoke test, and clean shutdown remain unverified, so WP-0108 is not marked fully complete or milestone-accepted.

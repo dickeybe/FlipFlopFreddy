@@ -26,3 +26,7 @@ These rules apply to every contributor and agent in this repository.
 - P0/P1 defects block milestone acceptance unless the Studio Director accepts the risk.
 - Approved specifications and decision records outrank chat discussion.
 
+## Unity advisory reviews
+
+- The Technical Architect serves as Unity adviser; use `studio-kit/policies/unity-advisory-review.md` before material Unity approach recommendations. Unity implementers and QA use the same evidence and determinism checks when reviewing the resulting work.
+- This review requirement does not authorize new agents, paid usage, implementation, publication, or milestone acceptance.

@@ -649,10 +649,9 @@ namespace FlipFlopFreddy.Unity.Tests
             pointerInput.SimulatePress(screenPos);
 
             // Bounded wait loop for deterministic completion.
-            var frames = 0;
-            while (reactionPlayer.IsPlaying && frames < 300)
+            var deadline = Time.realtimeSinceStartup + 5f;
+            while ((puzzleLostPresentedCount == 0 || reactionPlayer.IsPlaying) && Time.realtimeSinceStartup < deadline)
             {
-                frames++;
                 yield return null;
             }
 
@@ -745,10 +744,9 @@ namespace FlipFlopFreddy.Unity.Tests
             yield return null;
 
             // Bounded loop until the Key reaction (with visible key prop) has been presented.
-            var frames = 0;
-            while (!freddyView.IsKeyPropVisible && frames < 300)
+            var deadline = Time.realtimeSinceStartup + 5f;
+            while (!freddyView.IsKeyPropVisible && Time.realtimeSinceStartup < deadline)
             {
-                frames++;
                 yield return null;
             }
             Assert.That(freddyView.IsKeyPropVisible, Is.True,

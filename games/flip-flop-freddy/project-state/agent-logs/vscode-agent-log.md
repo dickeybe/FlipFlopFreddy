@@ -2,6 +2,90 @@
 
 Newest entries at top. No credentials, tokens, private keys, personal data, or full chat transcripts.
 
+## 2026-09-04 — Compact discovery board symbols
+
+- Director requested small symbols instead of board words. DiscoveryPrototypeView now uses compact font-safe symbols for cache hints/results, crossings, water and endpoints; label character size reduced from .075 to .045. HUD retains explanatory copy and symbol legend. No domain or memory-mode changes.
+- Updated DiscoveryPrototypeTests to assert compact symbols and hidden-content concealment; all five focused PlayMode tests passed, zero failed (`builds/discovery-symbol-tests.xml`), including full-set and loss presentation. Prior full/other focused totals are historical, not rerun this revision.
+- Updated discovery design/amendment records. Main Codex only, no subagents or paid API calls; exact inherited model/time/cost unmeasured. Local WebGL builds succeeded; compact overhead and Freddy-eye symbols checked with zero browser errors before the final destination-marker lift. Final raised-marker browser inspection remains pending. No publication.
+
+## 2026-09-04 — Hidden discovery and specialist handoffs
+
+- Director chose hidden contents and approved proceeding. New isolated discovery mode follows `docs/design/journey-discovery-v0.1.md` and `work-packages/WP-0109-discovery-amendment.md`; existing memory game and Freddy art remain unchanged. No public update authorized.
+- Sequential specialists used alongside main coordinator: Game Designer (rules/layouts), Technical Architect (isolation/atomic outcome review), Unity Engineer (five new source/test files), QA Engineer (independent static review). At most two active tasks. Provider OpenAI/Codex, inherited model variant not exposed; no OpenRouter/Kimi calls or additional paid-service use. Exact time/session usage unmeasured.
+- Engineer implemented DiscoverySession, DiscoveryPrototypeView, DiscoveryPrototypeBuilder, DiscoverySessionTests and DiscoveryPrototypeTests; Unity generated metadata. Main runs Unity/build/browser verification, owns records and addresses QA followups.
+- Focused domain run: 25 passed, 0 failed (`builds/discovery-editmode.xml`). Initial presentation run: 13 passed, 0 failed (`builds/discovery-playmode.xml`), including nine existing Journey tests. Not full-suite totals.
+- QA found no static P0/P1; identified coverage gaps and stale next-action wording. Main improved actual loss-concealment test, added view-driven complete-set/water/restart test, corrected wording. Expanded test run pending; browser build pending. No completion/acceptance claim.
+- First sandboxed Unity launch failed to open its log; authorized retry ran successfully. Existing unrelated work preserved; no commit/push, purchases, model configuration changes, or Sites edits.
+- Final verification: 14 focused PlayMode tests passed, 0 failed (`discovery-playmode-final.xml`); combined with 25 domain tests = 39 current focused passes, not a full regression suite. QA re-reviewed corrected tests/wording. New scene generated and WebGL build succeeded (`discovery-build.log`).
+- Actual browser smoke covered hidden/energy reveal, movement, first win/Next, blocked water/no charge, plank collection/consumption/bridge, V/R and Restart. Zero error-level console entries; existing FSR warning persists. Full-set flow automated, not fully browser-played. Optional Freddy-eye labels crowd (P2); default overhead usable, visual refinement deferred. Local `http://localhost:8933/?mode=hidden-discovery` reset Ready; public site unchanged. Prior scenes, memory domain/view/camera and ProjectSettings.asset hashes unchanged. Director playtest/acceptance pending.
+
+## 2026-09-03 — Desktop mouse/keyboard camera controls
+
+- Director approved right-drag rotation, wheel zoom, R reset, V viewpoint toggle, retaining gameplay buttons and left-click flips. Changed JourneyCameraRig, JourneyPrototypeView, JourneyPrototypeBuilder, JourneyPrototypeTests, design/WP records and this log. No domain/rule or asset changes.
+- Input is focus-gated; right-drag must start within board viewport and cancels on leaving/releasing; wheel is board-only; left-click while right-held cannot flip. WebGL generated HTML suppresses context menu only over canvas. Hint replaces camera buttons and reflects toggle destination. Touch camera gestures remain out of this desktop pass.
+- Verification: 9 focused PlayMode tests passed, 0 failed (`builds/journey-input-tests.xml`), including signal mapping, focus/bounds, reset and state invariance. Historical full-suite totals not rerun. WebGL build/browser checks pending.
+- Main OpenAI Codex only; no subagents, Kimi/OpenRouter, purchases or incremental external-service spend. Exact model variant/elapsed usage not measured. No parent repository commit/push or public publication; unrelated changes preserved.
+- Follow-up: WebGL build succeeded (`builds/journey-input-build.log`). Actual browser confirms two gameplay buttons/no camera buttons, hint text, V toggling viewpoint and R resetting with no puzzle-state changes; zero console errors in isolated test. Right-drag/wheel mapping, bounds and focus verified in automated signal tests; actual hardware drag/wheel and context-menu interaction remain for Director review (not claimed browser-tested). Local preview updated at http://localhost:8932/?controls=mouse-keyboard. No public publication.
+
+## 2026-09-03 — Camera exploration controls
+
+- Director approved elevated side perspective, limited rotation/zoom/reset and optional Freddy-eye view. Bounded change within WP-0109; larger map and tool puzzles deferred. No public publication authorized.
+- Files: new JourneyCameraRig.cs and Unity metadata; JourneyPrototypeView camera controls/label facing; JourneyPrototypeTests; design specification, work package and log. No puzzle domain, score, level layouts or character asset edits.
+- Controls: 38-degree elevated perspective with rotation -60..60, zoom multiplier .8..1.4, Reset View, Freddy/Board toggle. Default framing fits rotated board bounds including character height. First-person follows Freddy's position looking along the public route direction; no hidden lane lookup. Character renderer states restored when leaving. Round changes reset to board view.
+- Verification: 8 focused PlayMode tests passed, 0 failed (`builds/journey-camera-tests.xml`), including clamps/reset, projection, state invariance, renderer restoration and default board framing plus prior interaction tests. Full test suite not rerun. WebGL build and actual browser validation pending; no final visual claim yet.
+- Main OpenAI Codex only; no subagents, Kimi/OpenRouter, purchases or incremental external-service spend. Exact model variant/elapsed usage not measured. Parent repository not committed/pushed; unrelated user work preserved.
+- Camera build verification: WebGL succeeded (`builds/journey-camera-build.log`). Actual browser checked elevated board framing, both rotation buttons, zoom in/out, Reset View, Freddy-eye toggle, preview and safe crossing while in eye mode, return to visible Freddy in board mode and Restart. Isolated console contained zero errors; previously recorded nonfatal FSR warning remains. Local preview updated at http://localhost:8932/?camera=side-view; public release unchanged. Director visual acceptance pending.
+
+## 2026-09-03 — WebGL primitive stripping repair
+
+- Director reported incomplete depth preview. Browser console showed missing CapsuleCollider and NullReferenceException. Runtime-created cylinder scenery reached optional collider access before board initialization could finish. Editor tests did not reproduce the stripped-player environment.
+- Bounded repair: Presentation/link.xml preserves BoxCollider, SphereCollider, CapsuleCollider, MeshFilter and MeshRenderer; JourneyPrototypeView.Detail tolerates an absent optional collider. Unity metadata generated with build. Work-package defect record updated. No domain, rules, character assets or public site changes.
+- Verification pending actual rebuilt WebGL initialization/interactions. This is a P1 browser defect, not a cosmetic frame issue. No readiness claim from the seven historical Editor PlayMode tests.
+- Main OpenAI Codex only; no subagents, OpenRouter, purchases, or incremental external-service spend. Exact model variant/elapsed usage not measured. Parent repository not committed/pushed; unrelated user work preserved.
+- Repair verification: WebGL build succeeded (`builds/journey-stripping-fix-build.log`). Actual browser screenshots confirm complete HUD/board/Freddy/raised islands; wrong choice costs one flip without movement; isolated playthrough confirms safe and diagonal bridges, round-one win (150 points), Next Round clears crossings, Restart returns to round one/zero score. Isolated test tab reported zero runtime errors. One nonfatal FSR upscaling shader warning remains; postprocessing fallback requires a separate review if desired. Seven previous PlayMode tests are historical, not rerun this repair. Local preview is updated; public release unchanged. Browser-startup P1 resolved for the tested build; Director acceptance remains pending.
+
+## 2026-09-02 — WP-0109 dimensional presentation pass
+
+- Director approved the proposed raised islands, dimensional bridges and lighting pass. Changed JourneyPrototypeView, JourneyPrototypeTests, design specification, work package and this log. Existing camera/rules/score/celebration and character assets retained.
+- Added rock foundations reaching below water, layered shore/island landing surfaces, bridge planks/beams/supports, warm directional light with shadows and cooler ambient fill. Added scenery colliders disabled. Ambient state restored on teardown. No new tool or obstacle rules, water animation, paid art or service calls.
+- Verification: 7 focused PlayMode tests passed, 0 failed (`builds/journey-depth-tests.xml`), including input exclusion, raised foundation extents, landing height, bridge detail and reset checks. Full suite not rerun; prior totals are historical. Local WebGL build underway; visual approval pending. Existing PC asset supports soft shadows; mobile asset supports hard shadows only. No render-pipeline settings changed.
+- Main OpenAI Codex session only, no subagents/Kimi/OpenRouter. No incremental external-service spend; model variant and elapsed usage not measured. No public publication or parent-repository commit/push. Existing unrelated user changes preserved.
+- Build result: Unity WebGL succeeded (`builds/journey-depth-build.log`), localhost-only preview responds HTTP 200 at http://localhost:8932/. This separate preview contains the depth pass; existing Sites checkout/public release are not updated. Preview server left available for Director review. No final visual-quality claim without that review.
+
+## 2026-09-02 — WP-0109 visibility and continuous-path revision
+
+- Director feedback: direction liked, goals/consequences clear, meaningful memory challenge, rank motivated replay. Outer frame made the game hard to see; stones looked disconnected. Win celebration liked. Water/tool obstacles requested as eventual direction.
+- Bounded implementation: larger board viewport (76% vs 62%), tighter camera framing, solid non-interactive crossing decks laid before successful movement including final island, compact Sites wrapper, responsive Unity WebGL canvas. Existing domain, round content, Freddy art and celebration retained. No tool inventory/obstacle rules yet.
+- Files: JourneyPrototypeView.cs, JourneyPrototypeBuilder.cs, JourneyPrototypeTests.cs, design/playtest documents, WP-0109, this log; Sites app/globals.css and app/page.tsx; generated web output pending build.
+- Verification: focused PlayMode suite 6 passed, 0 failed (`builds/journey-visibility-tests.xml`), including camera allocation, safe path geometry/orientation, miss exclusion, restart cleanup, preview/input gates and win at zero time scale. Prior 138-test result belongs to earlier implementation; full suite not rerun for this presentation-only revision. Diff whitespace checks passed. Local wrapper responds HTTP 200. WebGL build underway; no final visual validation claimed.
+- Cost/model/time: main OpenAI Codex session only; no subagents, OpenRouter calls, purchases, or incremental external-service spend. Exact model variant and elapsed usage not measured.
+- Risks: Director must assess readability at their viewport; tool/clue mechanics remain deferred. Acceptance not inferred. Existing unrelated files preserved; no parent repository commit/push. Public deployment awaiting explicit approval.
+- Build follow-up: Unity WebGL succeeded (`builds/journey-visibility-build.log`); reproducible responsive CSS verified in output. Only index, Build, and TemplateData copied to Sites `public/journey-connected` (no non-shipping debug artifacts). Sites build succeeded; local root and game page return HTTP 200. Local preview left running at http://localhost:3000 for review. No browser visual QA or public deployment performed for this revision. Existing public version remains unchanged.
+
+## 2026-09-02 — WP-0109 Island Crossing implementation
+
+- Director approved implementation and automatic movement. Implemented an isolated three-round route-memory domain, top-down Journey scene/builder, board-integrated Freddy movement, preview, consequence feedback, celebration, retry, score and rank. Existing character assets reused.
+- Files: JourneySession, JourneyPrototypeView, JourneyPrototypeBuilder, FreddyJourney scene, three Journey test files and Unity metadata; two real-time timeout corrections in BoardIntegrationTests; design/playtest documents, WP-0109, and decision record.
+- Verification: 99 EditMode and 39 PlayMode tests passed, zero failures. First PlayMode run had two legacy frame-timeout failures, corrected without changing game rules. Backed up four legacy generated assets before tests and restored the changed legacy scene byte-for-byte.
+- Local WebGL build succeeded. Browser interaction verified safe movement/row advancement and found HUD text trails outside the camera viewport; opaque HUD bands added, rebuild underway. Automated suite results precede that presentation-only fix.
+- Director subsequently requested Sites delivery and explicitly approved replacement of the existing public game. Site wrapper copy updated for Island Crossing; publication pending.
+- Model/provider: main OpenAI Codex session only, no subagents or Kimi/OpenRouter calls. No purchases, installs or incremental external-service spend; subscription usage and elapsed time not separately measured.
+- Acceptance pending Director playtest. No claim that the pivot is validated. No parent-repository commit/push. Existing unrelated work preserved.
+- Follow-up: HUD-fix WebGL rebuild and Sites build succeeded. Public replacement explicitly approved; Sites version 3 deployed successfully at https://flip-flop-freddy.bedlam33.chatgpt.site on 2026-09-02. Sites-only source HEAD `5bc6222da06b4264551f9d713e7aea7a020cc158`. Previous game assets retained; non-shipping debug text excluded from publication. Final visual/playability acceptance remains with Director.
+
+---
+
+## 2026-08-30 — WP-0108 playtest recorded; top-down progression pivot proposed
+
+- **Objective:** Record the Director's structured viability feedback, classify issues, register the pivot decision, and prepare a bounded follow-on proposal.
+- **Action completed:** WP-0108 now records all nine Director answers. P1 findings: unclear objective/progress, weak action consequences, and absent replay/progression motivation. P2 findings: Freddy disconnected from play, visually unengaging gray-panel presentation, weak outcome feedback, and arbitrary-feeling flip allowance. The Director chose to pivot to a more interactive fixed-camera top-down 3D progression concept. D-016 records that approved direction. WP-0109 was created as a proposal only for one three-round graybox set with clear Point A-to-Point B goals, board-integrated Freddy feedback, consequential flips, and visible set score/rank.
+- **Files created/modified:** WP-0108 record; WP-0109 proposal; decision log; this coordination log.
+- **Verification:** Documentation consistency review only. No Unity, tests, builds, code, assets, Sites deployment, or publication settings changed.
+- **Cost:** $0 incremental external spend for this record/proposal. No metered usage, purchase, module installation, or auto top-up authorized by WP-0109.
+- **Risks/errors:** WP-0108 Windows standalone acceptance remains unmet. WP-0109 is not approved or implemented.
+- **Next intended action:** Stop for Director review of the WP-0109 proposal.
+- **Director decision needed:** Approve, amend, or reject WP-0109.
+
 ---
 
 ## 2026-08-30 — WP-0108 compressed WebGL build published publicly
